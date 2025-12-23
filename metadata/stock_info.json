@@ -1,0 +1,130 @@
+{
+  "_comment": "Stock Market Time Series Dataset - Stock Information",
+  "_author": "Molla Samser",
+  "_organization": "RSK World",
+  "_designer_tester": "Rima Khatun",
+  "_website": "https://rskworld.in/",
+  "_email": "help@rskworld.in",
+  "_phone": "+91 93305 39277",
+  "_address": "Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147",
+  
+  "dataset_info": {
+    "name": "Stock Market Time Series Dataset",
+    "version": "1.0.0",
+    "created_date": "2024-01-01",
+    "last_updated": "2024-12-31",
+    "description": "Historical stock market data with OHLCV prices, technical indicators for multiple stocks",
+    "format": "CSV",
+    "time_period": {
+      "start": "2020-01-02",
+      "end": "2020-12-31",
+      "frequency": "Daily",
+      "trading_days": 252
+    },
+    "currency": "USD"
+  },
+  
+  "stocks": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "exchange": "NASDAQ",
+      "country": "USA",
+      "market_cap": "Large Cap",
+      "description": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories worldwide.",
+      "file": "data/AAPL.csv",
+      "founded": "1976",
+      "ceo": "Tim Cook",
+      "headquarters": "Cupertino, California",
+      "employees": "147000+"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Technology",
+      "industry": "Internet Content & Information",
+      "exchange": "NASDAQ",
+      "country": "USA",
+      "market_cap": "Large Cap",
+      "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America.",
+      "file": "data/GOOGL.csv",
+      "founded": "1998",
+      "ceo": "Sundar Pichai",
+      "headquarters": "Mountain View, California",
+      "employees": "150000+"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "industry": "Software—Infrastructure",
+      "exchange": "NASDAQ",
+      "country": "USA",
+      "market_cap": "Large Cap",
+      "description": "Microsoft Corporation develops, licenses, and supports software, services, devices, and solutions worldwide.",
+      "file": "data/MSFT.csv",
+      "founded": "1975",
+      "ceo": "Satya Nadella",
+      "headquarters": "Redmond, Washington",
+      "employees": "200000+"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "exchange": "NASDAQ",
+      "country": "USA",
+      "market_cap": "Large Cap",
+      "description": "Amazon.com, Inc. engages in the retail sale of consumer products and subscriptions in North America and internationally.",
+      "file": "data/AMZN.csv",
+      "founded": "1994",
+      "ceo": "Andy Jassy",
+      "headquarters": "Seattle, Washington",
+      "employees": "1500000+"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "exchange": "NASDAQ",
+      "country": "USA",
+      "market_cap": "Large Cap",
+      "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems.",
+      "file": "data/TSLA.csv",
+      "founded": "2003",
+      "ceo": "Elon Musk",
+      "headquarters": "Austin, Texas",
+      "employees": "100000+"
+    }
+  ],
+  
+  "data_quality": {
+    "completeness": "100%",
+    "accuracy": "High",
+    "missing_values": "None",
+    "data_source": "Public Financial Markets",
+    "validation": "All prices adjusted for splits and dividends"
+  },
+  
+  "license": {
+    "type": "Educational & Research",
+    "terms": "Free for educational and research purposes",
+    "attribution": "RSK World - rskworld.in",
+    "commercial_use": "Contact for commercial licensing"
+  },
+  
+  "contact": {
+    "organization": "RSK World",
+    "founder": "Molla Samser",
+    "designer_tester": "Rima Khatun",
+    "website": "https://rskworld.in/",
+    "email": "help@rskworld.in",
+    "phone": "+91 93305 39277",
+    "address": "Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147"
+  }
+}
+
